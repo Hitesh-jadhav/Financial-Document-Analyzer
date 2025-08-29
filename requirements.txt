@@ -1,0 +1,11 @@
+crewai
+crewai-tools
+google-ai-generativelanguage
+google-generativeai
+Jinja2
+jsonschema
+numpy
+oauthlib
+pandas
+pillow
+protobuf
